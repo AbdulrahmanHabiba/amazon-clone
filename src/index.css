@@ -1,0 +1,127 @@
+@import 'swiper/css';
+@import 'swiper/css/navigation';
+@import 'swiper/css/pagination';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Amazon Clone Design System - All colors MUST be HSL */
+
+@layer base {
+  :root {
+    /* Amazon Brand Colors */
+    --amazon-dark: 180 2% 13%; /* #232F3E - Amazon header dark */
+    --amazon-dark-hover: 180 2% 20%; /* Slightly lighter for hover */
+    --amazon-orange: 36 100% 50%; /* #FF9900 - Amazon orange */
+    --amazon-orange-hover: 36 100% 45%; /* Darker orange for hover */
+    --amazon-light-blue: 191 100% 86%; /* Light blue accents */
+    
+    /* Layout Colors */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 13%;
+    
+    /* Header Navigation */
+    --nav-background: 180 2% 13%; /* Amazon dark */
+    --nav-foreground: 0 0% 100%;
+    --nav-accent: 36 100% 50%; /* Amazon orange */
+    --nav-accent-foreground: 0 0% 0%;
+    
+    /* Content Cards */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 13%;
+    --card-shadow: 0 0% 0% / 0.1;
+    
+    /* Form Elements */
+    --input: 0 0% 96%;
+    --input-foreground: 0 0% 13%;
+    --input-border: 0 0% 85%;
+    --input-focus: 36 100% 50%;
+    
+    /* Interactive Elements */
+    --primary: 36 100% 50%; /* Amazon orange */
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 36 100% 45%;
+    
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 13%;
+    --secondary-hover: 0 0% 92%;
+    
+    /* Status Colors */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 45 93% 47%;
+    --warning-foreground: 0 0% 0%;
+    --error: 0 84% 60%;
+    --error-foreground: 0 0% 100%;
+    
+    /* Borders and Dividers */
+    --border: 0 0% 90%;
+    --border-light: 0 0% 95%;
+    
+    /* Text Variations */
+    --muted: 0 0% 45%;
+    --muted-light: 0 0% 65%;
+    
+    --radius: 0.25rem; /* Amazon uses small border radius */
+  }
+
+  .dark {
+    --background: 0 0% 7%;
+    --foreground: 0 0% 98%;
+    
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 98%;
+    
+    --input: 0 0% 15%;
+    --input-foreground: 0 0% 98%;
+    --input-border: 0 0% 25%;
+    
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 98%;
+    --secondary-hover: 0 0% 20%;
+    
+    --border: 0 0% 20%;
+    --border-light: 0 0% 15%;
+    
+    --muted: 0 0% 65%;
+    --muted-light: 0 0% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  
+  /* Amazon-specific utilities */
+  .amazon-container {
+    @apply max-w-[1500px] mx-auto px-3;
+  }
+  
+  .amazon-card {
+    @apply bg-card border border-border-light rounded-sm shadow-sm;
+  }
+  
+  .amazon-button-primary {
+    @apply bg-primary hover:bg-primary-hover text-primary-foreground rounded-sm px-4 py-2 font-medium transition-colors;
+  }
+  
+  .amazon-button-secondary {
+    @apply bg-secondary hover:bg-secondary-hover text-secondary-foreground border border-border rounded-sm px-4 py-2 font-medium transition-colors;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
