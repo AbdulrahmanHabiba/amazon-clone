@@ -68,19 +68,19 @@ class ApiClient {
       {
         id: 'jewelery',
         name: 'Jewelery',
-        image: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce3b7?w=400&h=300&fit=crop',
+        image: 'https://img.freepik.com/premium-photo/luxury-expensive-jewelry-design-professional-macro-photography-black-background_950002-45843.jpg',
         productCount: 23
       },
       {
         id: "men's clothing",
         name: "Men's Clothing",
-        image: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&h=300&fit=crop',
+        image: 'https://img.freepik.com/free-photo/still-life-with-classic-shirts-hanger_23-2150828574.jpg?t=st=1761340222~exp=1761343822~hmac=ead5cdabfdb27438b8205363fd1dfe37e9d139f5201bdd4eed9f23b207f5a5bf&w=740',
         productCount: 34
       },
       {
         id: "women's clothing",
         name: "Women's Clothing",
-        image: 'https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400&h=300&fit=crop',
+        image: 'https://img.freepik.com/free-photo/still-life-spring-wardrobe-switch_23-2150478966.jpg',
         productCount: 28
       }
     ];
